@@ -40,4 +40,7 @@ let data = await pm.restReq("GetAssets"); // Hämtar en array av spel
 let assets = Inventory.loadThese(data); // Konverterar till `Inventory` objekt.
 ```
 
-# Auto-hanterade objekt
+# Auto-hanterade objekt i PageManager
+
+* `user` : Ett `User.js` objekt med den inloggade användaren. Använd `.exists()` för att se om en användare är inloggad.
+
