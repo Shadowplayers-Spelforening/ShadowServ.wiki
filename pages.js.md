@@ -10,6 +10,10 @@
 | str back |  | Ett ID till sidan tillbaka-knappen ska ta användaren. |
 | async function |  | En funktion som körs när admin-data uppdateras. Används främst för att kommunicera med fysiska enheter. |
 
+# HTML Kod
+
+Sidors HTML kod skrivs i index.html, men kan ändras via kod. Sidorna använder `id="page_<sidansNamn>"` och `class="page hidden"`.
+
 # class Page
 
 Alla funktioner i addPage har `this` som ett Page objekt. Page har följande parametrar och funktioner:
@@ -24,4 +28,4 @@ Alla funktioner i addPage har `this` som ett Page objekt. Page har följande par
 * `autoBind` : Uppdaterar [auto-bindings](Auto_Bindings).
 * `function setBack((str)back)` : Uppdaterar tillbaka-knappen.
 * `static make( str type = "div", str text = "", arr classList = [], DOMElement parent = false)` : Skapar ett DOM element av typen type och sätter innerText till text. Den lägger även till classList i elementets class list. Om parent inte är false lägger den till elementet i parent via `parent.append()`.
-
+* `function getDom` : Returnerar DOM elementet för sidan. Används för att ändra information på sidan.
