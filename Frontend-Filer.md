@@ -16,3 +16,16 @@ Följande filer finns i rootmappen
 * style.css : CSS för appen
 * [templates.js](templates.js) : Templates för kod som delas mellan sidor. T.ex. att rita kioskprodukter eller användare.
 
+# DbAsset.js
+
+Frontend använder objekt som struktureras under `/public/classes` för att hantera diverse databasobjekt som returneras från REST-APIn. De flesta har `extends DbAsset` som gör det enklare att ladda data.
+
+För att göra om ett JS objekt till ett databasobjekt kan du använda metoden `.load((obj)dataObj)`, anävnds ofta som första argument i `new`. DbAsset.
+
+* `int id` : Databas id-nummer.
+* `timestamp created`
+* `timestamp updated`
+* `function load((obj)data)` : Laddar data till ett objekt.
+* `static function loadThese((arr)objects)` : Returnerar en array av generella objekt som asset objekt.
+* `statis function loadThis((obj)data)` : Returnerar ett objekt.
+
