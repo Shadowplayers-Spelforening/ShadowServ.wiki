@@ -44,3 +44,8 @@ let assets = Inventory.loadThese(data); // Konverterar till `Inventory` objekt.
 
 * `user` : Ett `User.js` objekt med den inloggade användaren. Använd `.exists()` för att se om en användare är inloggad.
 
+# Notiser
+
+Visar temporära notiser längst upp på sidan, t.ex felmeddelanden. I de flesta funktionerna är det bara att använda `throw new Error(meddelande)` för att auto-generera ett felmeddelande. I `pages.js` kan du enkelt skapa felmeddelanden och notiser via `pm.addError(text)` och `pm.addNotice(text)`.
+
+
