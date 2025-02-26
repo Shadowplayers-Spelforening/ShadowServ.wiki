@@ -1,4 +1,4 @@
-`/public/pages.js` används för att bygga sidorna som används i appen. Den använder sig av [class PageManager](PageManager.js) för skapa sidorna. `pm.addPage` accepterar följande argument:
+`/public/pages.js` används för att bygga sidorna som används i appen. Den använder sig av `class PageManager` för skapa sidorna. `pm.addPage` accepterar följande argument:
 
 | Argument | Returns | Beskrivning |
 | --- | --- | --- |
