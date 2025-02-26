@@ -11,7 +11,7 @@ Fält som krävs:
 DB.js lägger automatiskt till följande parametrar:
 
 | Parameter | Typ| Beskrivning |
-| ------------- | ------------- |
+| ------------- | ------------- | --------- |
 | id | int | ID för objektet, relaterat till databastabellen. |
 | created | date | Datum då objektet skapades. |
 | updated | date | Datum då objektet uppdaterades. |
@@ -20,7 +20,7 @@ DB.js lägger automatiskt till följande parametrar:
 DB.js har följande funktioner:
 
 | Funktion  | Argument | Beskrivning |
-| ------------- | ------------- |
+| ------------- | ------------- | ---- |
 | constructor | | JS class constructor |
 | load | (obj)data | Laddar automatiskt data från ett objekt till detta objekt. Typer som laddas måste matcha typerna i objektet. Med undantag för str som kan auto-konverteras från JSON till ett objekt |
 | bool exists |  | Testar om objektet har ett positivt ID. |
