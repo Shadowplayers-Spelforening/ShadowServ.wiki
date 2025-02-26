@@ -12,5 +12,5 @@ Projektet använder enbart rå javascript, inga ramverk krävs.
 Följande mappstruktur används
 
 * modules : [Servermoduler](Servermoduler)
-* public : [Frontend filer](Frontend filer)
+* public : [Frontend filer](Frontend+Filer)
 
