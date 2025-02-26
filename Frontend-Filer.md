@@ -29,3 +29,15 @@ För att göra om ett JS objekt till ett databasobjekt kan du använda metoden `
 * `static function loadThese((arr)objects)` : Returnerar en array av generella objekt som asset objekt.
 * `statis function loadThis((obj)data)` : Returnerar ett objekt.
 
+# Rest
+
+För att kommunicera med servern bör du använda en metod från sidohanteraren `pm` i `/public/pages.js`.
+
+Ett exempel:
+
+```
+let data = await pm.restReq("GetAssets"); // Hämtar en array av spel
+let assets = Inventory.loadThese(data); // Konverterar till `Inventory` objekt.
+```
+
+# Auto-hanterade objekt
